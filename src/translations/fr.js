@@ -890,103 +890,112 @@ export const fr = {
     }
   },
   "cclp": {
-    "title": "Projet de bibliothèque des communautés de cacao",
-    "subtitle": "Inspirer la créativité par la lecture",
+    "title": "Cocoa Communities' Library Project",
+    "subtitle": "Building a lasting culture of reading in Ghana's cocoa-growing communities",
     "projectSnapshot": "Aperçu du projet",
     "partner": "Partenaire",
     "period": "Période",
     "country": "Pays d'opération",
     "category": "Catégorie",
-    "snapshotDescription": "Le projet de bibliothèque des communautés de cacao (CCLP) est un effort collaboratif entre Participatory Development Associates (PDA) et la Magic Libraries Foundation. Le projet vise à améliorer l'alphabétisation en lecture des enfants et à construire une culture de la lecture dans les communautés productrices de cacao dans les districts d'Ahafo Ano South East et Ahafo Ano South West de la région d'Ashanti. Initialement mis en œuvre de 2023 à 2024 dans 10 communautés, le projet a été renouvelé pour deux années supplémentaires (2025–2026) et étendu pour inclure 10 nouvelles communautés. L'initiative travaille en étroite collaboration avec le Service de l'éducation du Ghana, les dirigeants communautaires, les parents, les patrons, les directeurs d'école et les enfants eux-mêmes, et vise à avoir un impact positif sur la vie de 1 000 enfants.",
-    "projectObjectives": "Objectifs du projet",
-    "pdasTask": "Tâche de PDA",
-    "pdasTaskDescription": "PDA dirige la coordination globale et la mise en œuvre du projet en :",
+    "snapshotDescription": "The Cocoa Communities' Library Project (CCLP) is a partnership between Participatory Development Associates (PDA) and the Magic Libraries Foundation, aimed at improving children's reading literacy and nurturing a lasting culture of reading in cocoa-growing communities in the Ahafo Ano South East and Ahafo Ano South West Districts of Ghana's Ashanti Region. Launched in 2023 in ten communities, the project was renewed for a further two years (2025–2026) following its success and expanded to reach 20 communities. Working alongside the Ghana Education Service, traditional authorities, schools, parents and community volunteers, the project ensures children have regular access to engaging reading opportunities, quality books and supportive learning environments — building local ownership that will sustain reading long after the project ends.",
+    "projectObjectives": "Our Objectives",
+    "objectives": [
+      "Improve reading literacy among children in cocoa-growing communities.",
+      "Build a lifelong culture of reading.",
+      "Strengthen community ownership of children's learning.",
+      "Equip reading patrons, teachers and volunteers with practical literacy facilitation skills.",
+      "Create safe, engaging and child-centred spaces where children can develop a love for reading."
+    ],
+    "pdasTask": "PDA's Role",
+    "pdasTaskDescription": "PDA leads the coordination and implementation of the project by:",
     "pdasTaskPoints": [
-      "Faciliter la formation et le suivi des clubs de lecture communautaires",
-      "Organiser des évaluations de lecture au niveau communautaire, des événements d'alphabétisation et des formations",
-      "Engager les principales parties prenantes, y compris les autorités traditionnelles, les éducateurs et les parents",
-      "Se procurer des livres d'histoires auprès d'éditeurs locaux pour soutenir les clubs de lecture",
-      "Documenter les leçons et l'impact grâce à des rapports et des examens réguliers"
+      "Establishing and supporting community reading clubs.",
+      "Training reading patrons and community volunteers.",
+      "Conducting literacy assessments to track children's progress.",
+      "Organising reading events, competitions and literacy festivals.",
+      "Working closely with schools, parents, traditional leaders and district education authorities.",
+      "Procuring culturally relevant storybooks from Ghanaian publishers.",
+      "Monitoring project implementation and documenting learning to strengthen future programming."
     ],
-    "howWeWentAboutIt": "Comment nous nous y sommes pris",
-    "originalPhase": "Phase originale (2023–2024)",
-    "originalPhaseDescription": "Au cours de la phase initiale, PDA a mis en œuvre une série d'activités visant à favoriser l'amour de la lecture et à améliorer les résultats en alphabétisation chez les enfants de dix communautés productrices de cacao :",
-    "originalPhasePoints": [
-      "Réunions hebdomadaires des clubs de lecture : Des sessions d'alphabétisation régulières ont été organisées dans les bibliothèques communautaires, où les enfants ont participé à des activités de lecture guidée pour renforcer la compréhension et cultiver une habitude de lecture.",
-      "Compétitions et quiz de lecture inter-districts : PDA a organisé des compétitions et des quiz de lecture entre les différents districts. Ces événements ont encouragé une compétition amicale entre les jeunes lecteurs, aidant à renforcer la confiance et à évaluer leur compréhension des textes.",
-      "Festival annuel de lecture : Cette célébration à l'échelle du district a mis en évidence les réalisations des enfants et a promu l'alphabétisation grâce à la narration, des performances dramatiques, des expositions de livres et des défis de lecture.",
-      "Ateliers de formation : PDA a organisé des sessions de renforcement des capacités pour les enseignants, les bibliothécaires et les patrons de lecture, les équipant d'outils pratiques pour soutenir le développement de la lecture des enfants.",
-      "Engagements communautaires : Des réunions de sensibilisation ont été organisées avec les dirigeants traditionnels, les parents et d'autres parties prenantes pour promouvoir la propriété locale et assurer un soutien à long terme aux bibliothèques et aux clubs de lecture."
+    "howProjectWorks": "How the Project Works",
+    "howProjectWorksDescription": "The project combines access to books with regular opportunities for children to read together in fun, supportive environments.",
+    "howProjectWorksPoints": [
+      {
+        "title": "Community Reading Clubs",
+        "description": "Each participating community hosts a reading club where children meet weekly to participate in guided reading sessions, storytelling, comprehension activities, word games, spelling activities and creative exercises that strengthen literacy while making reading enjoyable."
+      },
+      {
+        "title": "Reading Assessments",
+        "description": "Periodic reading assessments help measure children's progress, identify learning gaps and generate evidence that informs future project activities. Assessments are conducted across lower and upper primary classes to monitor reading proficiency against expected grade levels."
+      },
+      {
+        "title": "Capacity Building",
+        "description": "Reading club patrons, teachers and volunteers receive regular training on effective reading facilitation techniques, child safeguarding and strategies for creating engaging learning experiences."
+      },
+      {
+        "title": "Community Ownership",
+        "description": "Traditional leaders, parents, School Management Teams, PTAs and district education officials actively participate in planning and supporting project activities. Their involvement helps ensure that libraries and reading clubs remain active and sustainable."
+      },
+      {
+        "title": "Access to Quality Books",
+        "description": "The project provides reading clubs with carefully selected storybooks from Ghanaian publishers, ensuring children have access to culturally relevant books across different reading levels."
+      }
     ],
-    "renewalPhase": "Phase de renouvellement et d'expansion (2025–2026)",
-    "renewalPhaseDescription": "Suite au succès de la première phase, le projet a été renouvelé pour deux années supplémentaires et étendu à dix nouvelles communautés :",
-    "renewalPhasePoints": [
-      "Signature du contrat et rapport d'impact : En janvier 2025, le rapport d'impact de la première phase a été finalisé et un nouveau contrat a été signé pour soutenir l'expansion du projet.",
-      "Entrée et profilage communautaires : En mars, PDA a effectué des visites d'entrée et des exercices de profilage dans les dix nouvelles communautés. Cette activité a fourni des informations vitales sur les contextes des communautés, a aidé à identifier les enfants qui bénéficieraient de l'initiative et a cartographié les principales parties prenantes locales et les patrons de lecture potentiels.",
-      "Évaluations de lecture : Des évaluations d'alphabétisation ont été menées pour déterminer les niveaux de lecture des enfants et comprendre les facteurs influençant leur intérêt pour la lecture. Ces résultats façonnent la conception des interventions pour la nouvelle phase.",
-      "Formation de clubs de lecture : Le travail est en cours pour établir des clubs de lecture dans les nouvelles communautés. PDA collabore avec les parties prenantes locales pour identifier des facilitateurs dédiés qui peuvent diriger des sessions hebdomadaires adaptées aux besoins d'alphabétisation des enfants.",
-      "Suivi des clubs existants : PDA a poursuivi l'engagement avec les clubs établis pendant la première phase. Par exemple, une visite au club de lecture de Kunsu a permis à l'équipe d'observer les progrès et d'interagir avec les enfants, le coordinateur du projet participant en tant que lecteur invité.",
-      "Achat de livres d'histoires : L'équipe a commandé 2 850 livres d'histoires culturellement pertinents auprès d'éditeurs ghanéens pour soutenir les clubs existants et nouveaux. Ces livres devraient être livrés d'ici la fin d'avril 2025."
+    "projectImpact": "Project Impact",
+    "projectImpactIntro": "Since its launch, the Cocoa Communities' Library Project has grown into a vibrant network of community reading clubs serving children across twenty cocoa-growing communities. To date, the project has:",
+    "projectImpactPoints": [
+      "Expanded from 10 to 20 communities across two districts.",
+      "Reached more than 2,500 children, including 1,675 girls and 825 boys.",
+      "Established and strengthened 20 community reading clubs.",
+      "Distributed thousands of culturally relevant storybooks, with each club now maintaining a growing library collection.",
+      "Conducted regular literacy assessments to monitor reading outcomes and guide project improvements.",
+      "Trained reading club patrons and facilitators in literacy instruction and child safeguarding.",
+      "Supported the renovation and strengthening of community library facilities.",
+      "Fostered stronger collaboration among schools, parents, traditional leaders and district education authorities."
     ],
-    "recentActivities2025": "Activités récentes (2025)",
-    "recentActivities2025Points": [
-      "Suivi des activités des clubs de lecture : Les sessions de lecture hebdomadaires fonctionnent maintenant efficacement dans les 20 communautés, avec une moyenne de 481 enfants participant dans les nouvelles communautés seules. Les clubs se réunissent une ou deux fois par semaine, engageant les enfants dans des activités conçues pour inspirer la créativité et la curiosité.",
-      "Distribution de livres d'histoires : Un total de 2 700 livres d'histoires a été distribué aux 10 nouveaux clubs, couvrant divers niveaux de lecture et intérêts. De nombreux enfants ont vécu la lecture indépendante pour la première fois.",
-      "Atelier de réflexion pour les facilitateurs de lecture : Un atelier de formation a été organisé pour 20 facilitateurs nouveaux et existants. Les sessions ont couvert les stratégies de facilitation de la lecture et la protection de l'enfance, que les participants ont soulignées comme les plus impactantes.",
-      "Activité de lecture du district (Ahafo Ano South East) : Environ 120 enfants de neuf clubs ont participé à une activité de lecture comprenant la narration, des défis de formation de mots et des visites de bibliothèque. Les enfants ont également exploré la bibliothèque du cluster d'Asuadei, s'engageant avec le bibliothécaire.",
-      "Rénovation des bibliothèques de cluster (Amangoase et Nyinanufu) : Amangoase : Réparations terminées sur les structures cassées, installation du plafond, des portes et des fenêtres en cours pour préparer le carrelage et la peinture. Nyinanufu : La communauté répare le plafond, le câblage et connecte la bibliothèque à l'électricité. Les dirigeants locaux se sont engagés à soutenir l'achèvement et la durabilité.",
-      "Engagements communautaires : Plusieurs réunions ont été organisées avec les chefs, les anciens et les parties prenantes éducatives pour garantir l'engagement communautaire pour les rénovations de bibliothèque et la durabilité à long terme des ressources du projet."
+    "projectImpactNote": "Monitoring data also shows encouraging signs of increased reading engagement. During reading assessments, many children were able not only to name several books they had read through the clubs but also confidently retell the stories, demonstrating improved comprehension and enthusiasm for reading.",
+    "recentHighlights": "Recent Highlights",
+    "recentHighlightsPoints": [
+      "The successful handover of the Nyinanufu Community Library, reinforcing community ownership and long-term sustainability.",
+      "Cluster Library Days bringing together 17 reading clubs and 178 children for collaborative reading, storytelling, artwork and literacy games.",
+      "More than 117 weekly reading sessions conducted across all 20 reading clubs over a three-month period.",
+      "Distribution of approximately 200 new storybooks to each reading club, further enriching children's access to quality reading materials.",
+      "Continued literacy assessments involving hundreds of children to measure progress and strengthen project learning."
     ],
-    "recentActivities2026": "Activités récentes (2026)",
-    "recentActivities2026Title": "Cérémonie officielle de remise de la bibliothèque communautaire de Nyinanufu",
-    "recentActivities2026Description": "Le 13 février 2026, la bibliothèque de Nyinanufu a été officiellement remise à la communauté dans le cadre du projet CCL. La cérémonie de remise a été suivie par 33 participants, notamment des autorités traditionnelles, des représentants d'écoles, des dirigeants communautaires, la direction de l'éducation, des patrons de clubs de lecture et des parents, tous réunis pour célébrer cette réalisation importante.",
-    "recentActivities2026Details": "L'événement a comporté une cérémonie de coupe de ruban pour transférer officiellement les ressources de la bibliothèque à la communauté. Les principales parties prenantes présentes ont prononcé des discours inspirants, mettant en évidence l'importance de la lecture, de l'éducation et de l'engagement communautaire dans la promotion de l'apprentissage tout au long de la vie. Le programme a également présenté des activités de lecture par deux membres du club de lecture. L'un a lu un livre intitulé \"Cocoa, A Treasure\", tandis qu'un autre a présenté une réflexion sur l'impact du projet sur les membres du club. Les participants ont été impressionnés par la confiance que les enfants ont affichée en lisant et leurs parents, qui étaient présents à la cérémonie, rayonnaient de fierté. La cérémonie a été un succès, avec une forte participation et un soutien communautaire. Les membres de la communauté ont chaleureusement embrassé la bibliothèque et se sont engagés à la gérer et à l'utiliser efficacement et durablement, avec l'objectif commun d'améliorer les résultats de lecture et d'alphabétisation pour les enfants de Nyinanufu et des communautés environnantes.",
     "communitiesInvolved": "Communautés impliquées",
+    "communitiesIntro": "The project currently serves communities across the Ahafo Ano South East and Ahafo Ano South West Districts, including:",
     "communitiesList": [
       "Kwamekyemkrom",
       "Pokukrom",
       "Amangoase",
       "Nsuta",
-      "Nyamebekyere 1",
+      "Nyamebekyere I",
       "Ohiapae",
-      "Onyinanufu",
+      "Nyinanufu",
       "Mmrobem",
-      "Nyamebekyere",
+      "Nyamebekyere II",
       "Kwakunum"
     ],
+    "communitiesNote": "Alongside additional communities added during the project's expansion.",
     "stakeholdersEngaged": "Parties prenantes engagées",
     "stakeholdersList": [
-      "Directeurs de district de l'éducation",
-      "Dirigeants traditionnels (chefs, anciens, porte-parole)",
-      "Acteurs au niveau scolaire (APEs, CMEs, parents, directeurs d'école, enseignants)"
+      "Ghana Education Service",
+      "Traditional authorities, chiefs and elders",
+      "School Management Teams and Parent-Teacher Associations",
+      "Parents and community volunteers",
+      "District education officials"
     ],
-    "upcomingActivities": "Activités à venir",
-    "upcomingActivitiesList": [
-      "Activité de lecture pour 10 clubs dans le district d'Ahafo Ano South West (sept 2025)",
-      "Compétition de lecture au niveau du cluster (nov 2025) pour les 20 clubs",
-      "Rénovation et mise en service des bibliothèques de cluster d'Amangoase et Nyinanufu",
-      "Achat de livres d'histoires supplémentaires pour distribution",
-      "Suivi continu des clubs de lecture dans les 20 communautés",
-      "Engagement communautaire continu pour soutenir la durabilité"
+    "lookingAhead": "Looking Ahead",
+    "lookingAheadDescription": "The Cocoa Communities' Library Project continues to expand opportunities for children to read, learn and thrive. Upcoming activities include:",
+    "lookingAheadList": [
+      "Cluster-level reading competitions.",
+      "Continued monitoring of reading clubs.",
+      "Additional storybook distribution.",
+      "Completion of library renovations.",
+      "Ongoing community engagement to strengthen local ownership and ensure the long-term sustainability of community libraries and reading clubs."
     ],
-    "rationale": "Justification du festival de lecture et des compétitions",
-    "competitionStructure": "Structure du festival de lecture et des compétitions",
-    "competitionDescription": "Les clubs de lecture des clusters 'A' et 'B' se disputent la position de champion de lecture, inspirant les étudiants à exceller en alphabétisation.",
     "storiesOfChange": "Histoires de changement",
-    "storiesDescription": "Lisez l'impact réel de notre projet sur la vie des enfants et des familles.",
-    "objectives": [
-      "Améliorer l'alphabétisation en lecture des enfants dans les communautés productrices de cacao",
-      "Construire une culture durable de la lecture chez les enfants",
-      "Renforcer l'implication communautaire dans l'apprentissage et le développement des enfants",
-      "Équiper les patrons et éducateurs locaux de compétences de facilitation de l'alphabétisation",
-      "Promouvoir l'engagement éducatif centré sur l'enfant grâce à des activités de lecture structurées"
-    ],
-    "rationalePoints": [
-      "Suscite l'intérêt des enfants pour la lecture et l'amour des livres.",
-      "Encourager la lecture pour le plaisir, la lecture diversifiée et le développement cognitif.",
-      "Renforcer la confiance, les compétences en alphabétisation et la créativité des enfants.",
-      "Engager les communautés locales, le Service de l'éducation du Ghana et d'autres parties prenantes pour soutenir les activités d'alphabétisation."
-    ]
+    "storiesDescription": "Lisez l'impact réel de notre projet sur la vie des enfants et des familles."
   },
   "vsla": {
     "title": "Inclusion financière et VSLA",

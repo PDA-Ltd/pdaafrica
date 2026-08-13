@@ -108,11 +108,12 @@ import React from "react";
 import {
   FaChild,
   FaCalendarAlt,
-  FaStar,
+  FaMapMarkerAlt,
   FaUserFriends,
   FaVenus,
 } from "react-icons/fa"; // Icons
-import CountUp from "react-countup"; // Animated Numbers
+import CountUpImport from "react-countup"; // Animated Numbers
+const CountUp = CountUpImport.default ?? CountUpImport;
 
 const QuickStats = () => {
   return (
@@ -121,12 +122,12 @@ const QuickStats = () => {
         About the Project
       </h2>
       <p className="text-gray-600 mt-4 px-4 md:px-12 font-poppins text-base text-center ">
-        A 2-year initiative by Participatory Development Associates (PDA) in
-        partnership with Magic Libraries Foundation.
+        A partnership between Participatory Development Associates (PDA) and
+        the Magic Libraries Foundation.
       </p>
       <p className="text-gray-600 mt-2 px-4 md:px-12 font-poppins text-base text-center mb-4 ">
-        It aims to promote reading literacy among children in cocoa-growing
-        communities in Ghana.
+        Improving reading literacy and nurturing a lasting culture of reading
+        among children in cocoa-growing communities in Ghana.
       </p>
 
       {/* Flex container to display stats side-by-side */}
@@ -136,13 +137,40 @@ const QuickStats = () => {
           <FaChild className="text-4xl text-orange mb-4" />
           <CountUp
             start={0}
-            end={1129}
+            end={2500}
             duration={2}
             className="text-4xl font-bold text-orange"
           />
           <p className="text-gray-700 mt-4 text-center">
-            Children participate in the reading clubs across 10 project
-            communities.
+            Children reached across 20 cocoa-growing communities.
+          </p>
+        </div>
+
+        {/* Communities Served */}
+        <div className="flex flex-col items-center justify-center p-6 hover:scale-110 transform transition-all duration-300">
+          <FaMapMarkerAlt className="text-4xl text-orange mb-4" />
+          <CountUp
+            start={0}
+            end={20}
+            duration={2}
+            className="text-4xl font-bold text-orange"
+          />
+          <p className="text-gray-700 mt-4 text-center">
+            Communities served, expanded from the original 10.
+          </p>
+        </div>
+
+        {/* Reading Clubs Established */}
+        <div className="flex flex-col items-center justify-center p-6 hover:scale-110 transform transition-all duration-300">
+          <FaUserFriends className="text-4xl text-orange mb-4" />
+          <CountUp
+            start={0}
+            end={20}
+            duration={2}
+            className="text-4xl font-bold text-orange"
+          />
+          <p className="text-gray-700 mt-4 text-center">
+            Community reading clubs established and strengthened.
           </p>
         </div>
 
@@ -151,63 +179,31 @@ const QuickStats = () => {
           <FaCalendarAlt className="text-4xl text-orange mb-4" />
           <CountUp
             start={0}
-            end={579}
+            end={117}
             duration={2}
             className="text-4xl font-bold text-orange"
           />
           <p className="text-gray-700 mt-4 text-center">
-            Children attend weekly reading sessions .
+            Weekly reading sessions held across all clubs in a recent
+            three-month period.
           </p>
         </div>
 
-        {/* Membership Increase */}
-        <div className="flex flex-col items-center justify-center p-6 hover:scale-110 transform transition-all duration-300">
-          <FaStar className="text-4xl text-orange mb-4" />
-          <CountUp
-            start={0}
-            end={148.7}
-            decimals={1}
-            duration={2}
-            className="text-4xl font-bold text-orange"
-          />
-          <p className="text-gray-700 mt-4 text-center">
-            Percentage increase in reading club membership since 2023.
-          </p>
-        </div>
-
-        {/* Attendance Increase */}
-        <div className="flex flex-col items-center justify-center p-6 hover:scale-110 transform transition-all duration-300">
-          <FaUserFriends className="text-4xl text-orange mb-4" />
-          <CountUp
-            start={0}
-            end={34.99}
-            decimals={2}
-            duration={2}
-            className="text-4xl font-bold text-orange"
-          />
-          <p className="text-gray-700 mt-4 text-center">
-            Percentage increase in reading club attendance over the period.
-          </p>
-        </div>
-
-        {/* Female Participation */}
+        {/* Girls Participating */}
         <div className="flex flex-col items-center justify-center p-6 hover:scale-110 transform transition-all duration-300">
           <FaVenus className="text-4xl text-orange mb-4" />
           <CountUp
             start={0}
-            end={300}
+            end={1675}
             duration={2}
             className="text-4xl font-bold text-orange"
           />
-          {/* <p className="text-4xl font-bold text-red">More Females</p> */}
           <p className="text-gray-700 mt-4 text-center">
-            More female children are involved in the reading clubs.
+            Girls participating in the reading clubs.
           </p>
         </div>
       </div>
     </section>
-
-    
   );
 };
 
