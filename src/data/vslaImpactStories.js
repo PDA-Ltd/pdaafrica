@@ -1,10 +1,11 @@
-import { comfort, emmanuel } from "../assets/images";
+import { comfort, emmanuel, akosuaLarry } from "../assets/images";
 
-export const VSLA_IMPACT_STORY_SLUGS = ["comfort", "emmanuel"];
+export const VSLA_IMPACT_STORY_SLUGS = ["comfort", "emmanuel", "akosua"];
 
 const IMAGES = {
   comfort,
   emmanuel,
+  akosua: akosuaLarry,
 };
 
 export function isValidVslaStorySlug(slug) {
@@ -41,6 +42,7 @@ export function getVslaImpactStoryDetail(t, slug) {
       learningToSave: s.learningToSave,
       rethinkingSpending: s.rethinkingSpending,
       strengtheningFamily: s.strengtheningFamily,
+      sections: s.sections,
       conclusion: s.conclusion,
     },
   };

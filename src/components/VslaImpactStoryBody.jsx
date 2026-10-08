@@ -77,6 +77,12 @@ const VslaImpactStoryBody = ({ story, t, name, location, group, image }) => (
               <p className="text-gray-700 leading-relaxed">{story.strengtheningFamily}</p>
             </div>
           )}
+          {story.sections && story.sections.map((section, index) => (
+            <div key={index}>
+              <h2 className="text-xl font-bold text-orange mb-3">{section.heading}</h2>
+              <p className="text-gray-700 leading-relaxed">{section.body}</p>
+            </div>
+          ))}
 
           <div className="pt-8 border-t border-gray-200">
             <p className="text-gray-700 leading-relaxed italic">{story.conclusion}</p>

@@ -1055,6 +1055,27 @@ export const en = {
         "rethinkingSpending": "I used to engage in impulse buying. But the financial literacy training has changed my way of thinking. Today, my approach is different. I no longer buy things carelessly; instead, I focus on saving so that I can use my money for important and meaningful purposes. The change did not happen overnight. It required reflection and a willingness to adjust long-standing habits. The training provided practical knowledge, but I made the deliberate choice to apply it in my daily life.",
         "strengtheningFamily": "One of the most significant outcomes for me has been within my household. The trainings have also positively shaped my family life. I have learned to support my wife more, and now I willingly give her a helping hand whenever I see she has a lot to do at home. For me, this represents more than shared chores. It reflects a shift in mindset about partnership and responsibility. By becoming more intentional both financially and at home, I see myself contributing more meaningfully to my family's wellbeing.",
         "conclusion": "This VSLA programme has truly helped me and my family. At the same time, my story reflects personal commitment — choosing to save consistently, choosing to spend wisely, and choosing to support my wife more actively. I sincerely thank the companies that brought this initiative to us. May the Lord bless you all so that you will continue to support us with more trainings like this. My experience demonstrates how financial literacy and group savings can serve as catalysts. When individuals internalize the lessons and act on them, the results extend beyond income — influencing habits, relationships, and long-term stability within the home."
+      },
+      "akosua": {
+        "name": "Akosua Larry",
+        "location": "Chiefkrom, Asunafo North Municipality",
+        "group": "Dua Biako VSLA Group",
+        "introduction": "My name is Akosua Larry, and I live in Chiefkrom in the Asunafo North Municipality of Goaso. I am the Box Keeper of the Dua Biako VSLA Group, and I also raise poultry as a source of livelihood. Before joining the VSLA and participating in the trainings that followed, I mainly saw my poultry as a way to make a living. Today, I see it differently. I now see my poultry as a business.",
+        "sections": [
+          {
+            "heading": "Understanding the Business Behind the Poultry",
+            "body": "Through the VSLA and, in particular, the Farmer Business School (FBS) training, I have learned to think differently about how I manage my poultry business. The FBS taught me to pay closer attention to my costs and pricing. I now look at how much I spend, how much I charge, and what is left after my expenses. I have started thinking more carefully about profitability and asking myself an important question: What is my business truly earning?"
+          },
+          {
+            "heading": "Investing with Purpose",
+            "body": "The training has also changed the way I make investment decisions. I no longer make decisions simply because an opportunity is available. I take time to consider the opportunity, weigh the costs and potential benefits, and decide whether it makes sense for my business. This has helped me become more deliberate about where I put my money and how I plan for the future."
+          },
+          {
+            "heading": "Building for the Future",
+            "body": "My goal now is not simply to keep my poultry activity going. I want to build a sustainable and growing business. What started as a subsistence activity is gradually becoming an intentional enterprise. The VSLA and the training I received have helped me see my poultry differently, understand the business behind it, and make decisions with greater purpose."
+          }
+        ],
+        "conclusion": "I am proud of how far I have come, and I am looking forward to growing my business even further."
       }
     }
   },

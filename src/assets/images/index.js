@@ -48,6 +48,7 @@ import customer3 from "./customer3.png";
 import customer4 from "./customer4.png";
 import comfort from "./ComfortKwakye.jpg";
 import emmanuel from "./EmmanuelZoryiku.jpg";
+import akosuaLarry from "./Akosua_Larry_VSLA.jpeg";
 
 import reachout from "./reachout.jpg";
 
@@ -237,6 +238,7 @@ export {
   customer4,
   comfort,
   emmanuel,
+  akosuaLarry,
   reachout,
   Image1,
   Image2,

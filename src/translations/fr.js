@@ -1054,6 +1054,27 @@ export const fr = {
         "rethinkingSpending": "J'avais l'habitude de faire des achats impulsifs. Mais la formation en éducation financière a changé ma façon de penser. Aujourd'hui, mon approche est différente. Je n'achète plus les choses négligemment ; au lieu de cela, je me concentre sur l'épargne afin de pouvoir utiliser mon argent à des fins importantes et significatives. Le changement ne s'est pas produit du jour au lendemain. Il a fallu de la réflexion et une volonté d'ajuster des habitudes de longue date. La formation a fourni des connaissances pratiques, mais j'ai fait le choix délibéré de les appliquer dans ma vie quotidienne.",
         "strengtheningFamily": "L'un des résultats les plus significatifs pour moi a été au sein de mon foyer. Les formations ont également façonné positivement ma vie familiale. J'ai appris à soutenir ma femme davantage, et maintenant je lui donne volontiers un coup de main chaque fois que je vois qu'elle a beaucoup à faire à la maison. Pour moi, cela représente plus que des tâches partagées. Cela reflète un changement d'état d'esprit concernant le partenariat et la responsabilité. En devenant plus intentionnel à la fois financièrement et à la maison, je me vois contribuer plus significativement au bien-être de ma famille.",
         "conclusion": "Ce programme VSLA a vraiment aidé ma famille et moi. En même temps, mon histoire reflète un engagement personnel — choisir d'épargner régulièrement, choisir de dépenser sagement et choisir de soutenir ma femme plus activement. Je remercie sincèrement les entreprises qui ont apporté cette initiative. Que le Seigneur vous bénisse tous afin que vous continuiez à nous soutenir avec plus de formations comme celle-ci. Mon expérience démontre comment l'éducation financière et l'épargne de groupe peuvent servir de catalyseurs. Lorsque les individus intériorisent les leçons et agissent en conséquence, les résultats vont au-delà du revenu — influençant les habitudes, les relations et la stabilité à long terme au sein du foyer."
+      },
+      "akosua": {
+        "name": "Akosua Larry",
+        "location": "Chiefkrom, municipalité d'Asunafo Nord",
+        "group": "Groupe VSLA Dua Biako",
+        "introduction": "Je m'appelle Akosua Larry et je vis à Chiefkrom, dans la municipalité d'Asunafo Nord, à Goaso. Je suis la gardienne de la caisse (Box Keeper) du Groupe VSLA Dua Biako, et j'élève aussi des volailles comme source de revenus. Avant de rejoindre le VSLA et de participer aux formations qui ont suivi, je considérais surtout mon élevage de volailles comme un simple moyen de subsistance. Aujourd'hui, je le vois différemment. Je considère désormais mon élevage de volailles comme une entreprise.",
+        "sections": [
+          {
+            "heading": "Comprendre l'aspect commercial de l'élevage de volailles",
+            "body": "Grâce au VSLA et, en particulier, à la formation Farmer Business School (FBS), j'ai appris à penser différemment la façon dont je gère mon activité avicole. La FBS m'a appris à prêter une attention plus grande à mes coûts et à mes prix de vente. Je regarde désormais combien je dépense, combien je facture, et ce qu'il me reste après mes dépenses. J'ai commencé à réfléchir plus attentivement à la rentabilité, en me posant une question importante : que gagne réellement mon entreprise ?"
+          },
+          {
+            "heading": "Investir avec intention",
+            "body": "La formation a également changé ma façon de prendre des décisions d'investissement. Je ne prends plus de décisions simplement parce qu'une opportunité se présente. Je prends le temps d'examiner l'opportunité, de peser les coûts et les bénéfices potentiels, et de déterminer si cela a du sens pour mon entreprise. Cela m'a aidée à être plus réfléchie quant à l'endroit où je place mon argent et à la façon dont je planifie l'avenir."
+          },
+          {
+            "heading": "Construire pour l'avenir",
+            "body": "Mon objectif n'est plus simplement de maintenir mon activité avicole. Je veux construire une entreprise durable et en croissance. Ce qui a commencé comme une activité de subsistance devient progressivement une entreprise réfléchie. Le VSLA et la formation que j'ai reçue m'ont aidée à voir mon élevage de volailles différemment, à comprendre l'aspect commercial qui le sous-tend, et à prendre des décisions avec davantage d'intention."
+          }
+        ],
+        "conclusion": "Je suis fière du chemin parcouru, et j'ai hâte de faire grandir mon entreprise encore davantage."
       }
     }
   },
