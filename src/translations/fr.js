@@ -446,6 +446,12 @@ export const fr = {
     "analytics": "Analytique",
     "marketing": "Marketing"
   },
+  "holiday": {
+    "greeting": "Joyeuses fêtes de fin d'année",
+    "closed": "Nos bureaux seront fermés du {from} au {until}.",
+    "reopen": "Nous rouvrons le {date}.",
+    "dismiss": "Masquer l'avis de fermeture"
+  },
   "donate": {
     "title": "Faire la différence",
     "subtitle": "Votre don aide à autonomiser les communautés à travers l'Afrique subsaharienne",

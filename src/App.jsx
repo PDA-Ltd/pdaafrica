@@ -121,6 +121,7 @@ import { Outlet, useLocation } from "react-router-dom";
 import PDAAFRICAMenu from "./components/PDAAFRICAMenu";
 import { LanguageProvider } from "./contexts/LanguageContext";
 import CookieConsent from "./components/CookieConsent";
+import HolidayNoticeStrip from "./components/HolidayNoticeStrip";
 import { useEffect } from "react";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
@@ -214,6 +215,10 @@ const App = () => {
 
         {/* Cookie Consent Banner */}
         <CookieConsent />
+
+        {/* Holiday closure notice. Takes itself down on its own dates, and
+            keeps off the home and contact pages, which carry the artwork. */}
+        <HolidayNoticeStrip />
       </main>
     </LanguageProvider>
   );

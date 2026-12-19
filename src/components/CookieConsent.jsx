@@ -3,6 +3,17 @@ import { useLanguage } from "../contexts/LanguageContext";
 import { en } from "../translations/en.js";
 import { fr } from "../translations/fr.js";
 
+/**
+ * Fired once the visitor has answered the banner, whichever way.
+ * The holiday notice strip is also fixed to the bottom and waits for this
+ * before showing itself, so the two never stack.
+ */
+export const COOKIE_CONSENT_EVENT = "pda:cookie-consent";
+
+const announceConsent = () => {
+  window.dispatchEvent(new Event(COOKIE_CONSENT_EVENT));
+};
+
 const CookieConsent = () => {
   const { language } = useLanguage();
   const [showBanner, setShowBanner] = useState(false);
@@ -31,6 +42,7 @@ const CookieConsent = () => {
       timestamp: new Date().toISOString(),
     }));
     setShowBanner(false);
+    announceConsent();
   };
 
   const handleRejectAll = () => {
@@ -41,6 +53,7 @@ const CookieConsent = () => {
       timestamp: new Date().toISOString(),
     }));
     setShowBanner(false);
+    announceConsent();
   };
 
   const handleSavePreferences = () => {
@@ -50,6 +63,7 @@ const CookieConsent = () => {
     }));
     setShowBanner(false);
     setShowCustomize(false);
+    announceConsent();
   };
 
   if (!showBanner) return null;

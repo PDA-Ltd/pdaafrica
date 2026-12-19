@@ -393,4 +393,62 @@ body {
     /* Adds spacing for a refined look */
   }
 
+  /* The home hero becomes a carousel during the holiday closure window.
+     slick wraps each slide in divs of its own, which otherwise collapse to the
+     slide's content height, so the full-height hero needs these passed down. */
+  .hero-slider,
+  .hero-slider .slick-list,
+  .hero-slider .slick-track,
+  .hero-slider .slick-slide>div {
+    height: 100%;
+  }
+
+  .hero-slider .slick-dots {
+    bottom: 1rem;
+    z-index: 20;
+  }
+
+  .hero-slider .slick-dots li button:before {
+    color: #ffffff;
+    opacity: 0.6;
+    font-size: 10px;
+  }
+
+  .hero-slider .slick-dots li.slick-active button:before {
+    color: #ffffff;
+    opacity: 1;
+  }
+
+  /* Holiday closure notice: the little bells either side of the greeting.
+     Plain CSS keyframes, no animation library. Purely decorative, so the
+     markup is aria-hidden and the motion is dropped for anyone who has asked
+     their system for reduced motion. */
+  @keyframes holiday-bell-swing {
+
+    0%,
+    100% {
+      transform: rotate(-13deg);
+    }
+
+    50% {
+      transform: rotate(13deg);
+    }
+  }
+
+  .animate-holiday-bell {
+    transform-origin: 50% 10%;
+    animation: holiday-bell-swing 1.8s ease-in-out infinite;
+  }
+
+  /* The mirrored bell swings against its partner rather than with it. */
+  .animate-holiday-bell-alt {
+    animation-delay: -0.9s;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .animate-holiday-bell {
+      animation: none;
+    }
+  }
+
 }

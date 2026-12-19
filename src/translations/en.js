@@ -447,6 +447,12 @@ export const en = {
     "analytics": "Analytics",
     "marketing": "Marketing"
   },
+  "holiday": {
+    "greeting": "Happy Holiday Season",
+    "closed": "Our offices will be closed from {from} to {until}.",
+    "reopen": "We reopen on {date}.",
+    "dismiss": "Dismiss holiday notice"
+  },
   "donate": {
     "title": "Make a Difference",
     "subtitle": "Your donation helps empower communities across Sub-Saharan Africa",

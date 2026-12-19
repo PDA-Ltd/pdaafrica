@@ -11,12 +11,20 @@ import { useLanguage } from "../contexts/LanguageContext";
 import { en } from "../translations/en";
 import { fr } from "../translations/fr";
 import { useScrollAnimation } from "../hooks/useScrollAnimation";
+import {
+  useHolidayNotice,
+  HolidayArtwork,
+  HolidayNoticeText,
+} from "../components/HolidayNotice";
 
 const Slider = ReactSlick.default ?? ReactSlick;
 
 const Home = () => {
   const { language } = useLanguage();
   const t = language === "en" ? en.home : fr.home;
+
+  // null out of season, which is what takes the slide out of the rotation.
+  const holidayCopy = useHolidayNotice();
   
   // Scroll animations
   const [statsRef, statsVisible] = useScrollAnimation();
@@ -72,50 +80,101 @@ const Home = () => {
 
   return (
     <div className="min-h-screen font-poppins">
-      {/* Hero Section - Video */}
+      {/* Hero Section - Video, led in the holiday season by the closure notice */}
       <section className="relative w-full h-[70vh] min-h-[400px] md:h-[80vh] bg-black overflow-hidden">
-        <video
-          src={newhero}
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="auto"
-          className="absolute inset-0 w-full h-full object-cover z-0"
-        />
-        {/* Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-black/20" />
+        {(() => {
+          const videoSlide = (
+            <div key="video" className="relative w-full h-full">
+              <video
+                src={newhero}
+                autoPlay
+                muted
+                loop
+                playsInline
+                preload="auto"
+                className="absolute inset-0 w-full h-full object-cover z-0"
+              />
+              {/* Overlay: keeps the standing copy legible over the video.
+                  Deliberately absent from the holiday slide, where it would
+                  only mute the artwork. */}
+              <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-black/20" />
 
-        {/* Hero Content */}
-        <div className="relative z-10 h-full flex items-center">
-          <div className="max-w-7xl mx-auto px-6">
-            <div className="max-w-2xl">
-              <p className="text-sm md:text-base uppercase tracking-[0.2em] text-orange mb-3">
-                {language === "en" ? "Everyone Matters" : "Chacun compte"}
-              </p>
-              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4">
-                {t.welcome}
-              </h1>
-              <p className="text-base md:text-lg text-white/90 max-w-xl mb-8">
-                {t.aboutDescription}
-              </p>
-              <div className="flex flex-wrap gap-3 md:gap-4">
-                <Link
-                  to="/about-us"
-                  className="inline-flex items-center justify-center min-h-[44px] px-6 py-3 md:px-8 md:py-4 bg-orange text-white font-semibold rounded-lg shadow-lg hover:bg-orange/90 transition-colors text-sm md:text-base"
-                >
-                  {t.learnMore}
-                </Link>
-                <Link
-                  to="/projects"
-                  className="inline-flex items-center justify-center min-h-[44px] px-6 py-3 md:px-8 md:py-4 bg-white/10 text-white font-semibold rounded-lg border border-white/40 backdrop-blur hover:bg-white/20 transition-colors text-sm md:text-base"
-                >
-                  {t.programmes}
-                </Link>
+              {/* Hero Content */}
+              <div className="relative z-10 h-full flex items-center">
+                <div className="max-w-7xl mx-auto px-6">
+                  <div className="max-w-2xl">
+                    <p className="text-sm md:text-base uppercase tracking-[0.2em] text-orange mb-3">
+                      {language === "en" ? "Everyone Matters" : "Chacun compte"}
+                    </p>
+                    <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4">
+                      {t.welcome}
+                    </h1>
+                    <p className="text-base md:text-lg text-white/90 max-w-xl mb-8">
+                      {t.aboutDescription}
+                    </p>
+                    <div className="flex flex-wrap gap-3 md:gap-4">
+                      <Link
+                        to="/about-us"
+                        className="inline-flex items-center justify-center min-h-[44px] px-6 py-3 md:px-8 md:py-4 bg-orange text-white font-semibold rounded-lg shadow-lg hover:bg-orange/90 transition-colors text-sm md:text-base"
+                      >
+                        {t.learnMore}
+                      </Link>
+                      <Link
+                        to="/projects"
+                        className="inline-flex items-center justify-center min-h-[44px] px-6 py-3 md:px-8 md:py-4 bg-white/10 text-white font-semibold rounded-lg border border-white/40 backdrop-blur hover:bg-white/20 transition-colors text-sm md:text-base"
+                      >
+                        {t.programmes}
+                      </Link>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
-          </div>
-        </div>
+          );
+
+          // An array, not `{holidayCopy && <Slide/>}` — react-slick counts a
+          // falsy child as a slide and would leave a blank one out of season.
+          const holidaySlide = holidayCopy
+            ? [
+                <div
+                  key="holiday"
+                  className="relative w-full h-full bg-gradient-to-r from-[#5d0e15] via-[#7a151f] to-[#8d1a24]"
+                >
+                  {/* No dark wash and no standing copy or buttons on this
+                      slide: they are left out of the DOM entirely rather than
+                      hidden with a class. */}
+                  <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 sm:gap-6 px-4 py-6">
+                    <HolidayArtwork className="w-full max-w-5xl max-h-[46%] bg-transparent" />
+                    <HolidayNoticeText copy={holidayCopy} className="text-white max-w-3xl" />
+                  </div>
+                </div>,
+              ]
+            : [];
+
+          const slides = [...holidaySlide, videoSlide];
+
+          // Out of season there is one slide and no carousel at all: the hero
+          // is exactly what it was before this notice existed.
+          if (slides.length === 1) return videoSlide;
+
+          return (
+            <Slider
+              dots
+              infinite
+              speed={700}
+              fade
+              slidesToShow={1}
+              slidesToScroll={1}
+              autoplay
+              autoplaySpeed={7000}
+              pauseOnHover={false}
+              arrows={false}
+              className="hero-slider h-full"
+            >
+              {slides}
+            </Slider>
+          );
+        })()}
       </section>
 
       {/* Impact Statistics Section - hidden but code preserved */}

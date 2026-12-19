@@ -186,6 +186,7 @@ import sanni from "./Sanni.jpg";
 import incoom from "./Incoom.jpg";
 import tietaar from "./Tietaar.jpg";
 import socam from "./Socam.jpg";
+import holiday_closure from "./holiday_closure_2026.jpeg";
 
 
 export {
@@ -367,5 +368,6 @@ export {
   incoom,
   tietaar,
   socam,
+  holiday_closure,
 
 };
